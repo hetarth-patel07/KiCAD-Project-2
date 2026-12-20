@@ -1,0 +1,7 @@
+﻿*.lck
+~*
+*_backup*/
+*-backups/
+*.bak
+*.bck
+fp-info-cache
